@@ -1,0 +1,84 @@
+# ── Credentials & secrets ─────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+
+# ── Virtual environments ───────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+.python-version
+
+# ── Data — raw scraped data contains GitHub usernames & SO post IDs ───────────
+data/raw/
+data/raw/.questions_cache/
+
+# ── Data — processed data contains GitHub usernames in pair IDs ───────────────
+data/processed/
+data/review/
+
+# ── Large data files (anywhere in the repo) ───────────────────────────────────
+*.jsonl
+*.parquet
+*.csv
+*.tsv
+
+# ── Model weights — never commit binary model files ───────────────────────────
+*.safetensors
+*.bin
+*.gguf
+*.pt
+*.pth
+*.ckpt
+*.pkl
+
+# ── Training outputs ──────────────────────────────────────────────────────────
+training/adapters/
+training/fused_model/
+training/mlx_train.jsonl
+training/mlx_valid.jsonl
+training/train.jsonl
+training/valid.jsonl
+
+# ── HuggingFace upload cache (stored inside fused_model/) ─────────────────────
+**/.cache/
+
+# ── Evaluation results (contain model outputs, may include user-sourced text) ──
+eval/results/
+
+# ── Logs (may contain file paths with usernames, API call details) ─────────────
+logs/
+*.log
+nohup.out
+
+# ── IDE & editor ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+__MACOSX/
+._*
+
+# ── Windows ───────────────────────────────────────────────────────────────────
+Thumbs.db
+ehthumbs.db
+Desktop.ini

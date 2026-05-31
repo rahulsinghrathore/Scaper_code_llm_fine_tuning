@@ -1,0 +1,16 @@
+# Core — data collection and filtering (all platforms)
+requests>=2.28.0
+python-dotenv>=1.0.0
+tqdm>=4.65.0
+datasets>=2.14.0
+
+# Eval
+cssselect>=1.2.0
+lxml>=4.9.0
+
+# Publishing
+huggingface-hub>=0.19.0
+
+# Training — Apple Silicon only (M1/M2/M3/M4)
+# Remove or comment out on Linux/Windows
+mlx-lm>=0.22.0

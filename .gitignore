@@ -1,0 +1,20 @@
+# ── Credentials & secrets ─────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Virtual environment ───────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+._*
+__MACOSX/
+
+# ── Temp / background process output ──────────────────────────────────────────
+nohup.out
+*.log
+.vscode/
+.vscode 
